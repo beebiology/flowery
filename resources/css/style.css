@@ -1,0 +1,94 @@
+html, body {
+    font-family: "Brush Script MT" Garamond, Helvetica, sans-serif;
+    font-size: 20px;
+    color: pink;
+    height: 100%;
+    background-color: rgb(93, 93, 11);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body h1 {
+    position: absolute;
+    top: 30%;
+    z-index: 5;
+    width: 100%;
+
+    font-size: 7rem;
+    letter-spacing: 12px;
+    padding: 80px 0;
+    opacity: 0.8;
+    text-align: center;
+    transition: transform 1s ease-in-out 3.5s, color 5s linear, opacity 0.5s;
+}
+
+body h1:hover {
+    transform: scale(10);
+    color: rgba(250,0,0);
+    opacity: 1;
+}
+
+.noodles {
+    cursor: pointer;
+}
+
+.restart {
+    cursor: pointer;
+    color: inherit;
+}
+
+.rainbow {
+    display: flex;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.rainbow div {
+    flex: 1 0 12.5%;
+    z-index: 4;
+    transition: opacity 4s linear 500ms
+}
+
+.rainbow div:hover {
+    opacity: 0;
+}
+
+.rainbow p {
+    position: absolute;
+    font-size: 6rem;
+}
+
+.red {
+    background-color: red;
+}
+
+.orange {
+    background-color: orange;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.indigo {
+    background-color: indigo;
+}
+
+.violet {
+    background-color: violet;
+}
+
+.white {
+    background-color: white;
+}
